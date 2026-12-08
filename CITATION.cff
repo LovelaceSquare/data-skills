@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these guides, please cite them using this metadata."
+type: software
+title: "Help your AI assistant clean data and open lab files"
+version: "0.2.0"
+date-released: 2026-12-09
+authors:
+  - family-names: "Gómez-Sánchez"
+    given-names: "Adrián"
+    affiliation: "Lovelace's Square"
+repository-code: "https://github.com/LovelaceSquare/data-skills"
+url: "https://lovelacesquare.org"
+license: MIT
+keywords:
+  - data-cleaning
+  - instrument-files
+  - ai-agents
+  - agent-skills
